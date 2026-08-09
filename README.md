@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://taskfleet.app/"><img src="https://img.shields.io/badge/powered%20by-TaskFleet%20AI-F47A2A?labelColor=12283F" alt="Powered by TaskFleet AI" /></a>
+  <a href="https://fieldfleet-demo.taskfleet.app/"><img src="https://img.shields.io/badge/live%20demo-read--only-F47A2A?labelColor=12283F" alt="Open the FieldFleet read-only demo" /></a>
   <a href="https://taskfleetai.github.io/fieldfleet/"><img src="https://img.shields.io/badge/website-fieldfleet-12283F?labelColor=12283F" alt="Website" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Elastic%202.0-orange?labelColor=12283F" alt="License: Elastic License 2.0" /></a>
   <img src="https://img.shields.io/badge/Flutter-web%20%7C%20iOS%20%7C%20Android%20%7C%20desktop-12283F" alt="Flutter multi-platform" />
@@ -19,12 +20,22 @@
 </p>
 
 <p align="center">
+  <a href="https://fieldfleet-demo.taskfleet.app/">Live demo</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#product-tour">Product tour</a> ·
   <a href="#feature-tour">Features</a> ·
   <a href="#self-hosting">Self-hosting</a> ·
   <a href="#license">License</a>
 </p>
+
+---
+
+## Live demo
+
+Explore the TaskFleet-operated, read-only FieldFleet demo at
+**[fieldfleet-demo.taskfleet.app](https://fieldfleet-demo.taskfleet.app/)**. It signs in
+automatically to an isolated workspace containing synthetic projects, customers, vendors, and
+tasks. Database writes and mutating API calls are blocked; no customer data is used.
 
 ---
 
@@ -37,6 +48,8 @@
 </p>
 
 <p align="center">
+  <a href="https://fieldfleet-demo.taskfleet.app/"><strong>Open the live read-only demo</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://taskfleetai.github.io/fieldfleet/#demo"><strong>▶&nbsp; Watch the 1-minute product tour</strong></a>
   &nbsp;·&nbsp;
   <a href="site/assets/fieldfleet-demo.mp4">Download the MP4</a> (14&nbsp;MB)
