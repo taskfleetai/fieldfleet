@@ -60,6 +60,15 @@ void main() {
     );
 
     expect(find.textContaining('Public read-only demo'), findsOneWidget);
+    expect(
+      find.byWidgetPredicate(
+        (widget) =>
+            widget is Semantics &&
+            widget.properties.label ==
+                'Public read-only demo. Sample data only. Changes are disabled.',
+      ),
+      findsOneWidget,
+    );
     expect(find.text('View source'), findsOneWidget);
     expect(find.text('Demo content'), findsOneWidget);
   });

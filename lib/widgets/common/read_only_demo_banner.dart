@@ -27,44 +27,50 @@ class ReadOnlyDemoBanner extends StatelessWidget {
     if (!enabled) return child;
 
     return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Material(
-          color: const Color(0xFFFFF3D6),
-          child: SafeArea(
-            bottom: false,
-            child: Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.base,
-                vertical: AppSpacing.xs,
-              ),
-              child: Wrap(
-                alignment: WrapAlignment.center,
-                crossAxisAlignment: WrapCrossAlignment.center,
-                spacing: AppSpacing.sm,
-                children: [
-                  const Icon(
-                    Icons.visibility_outlined,
-                    size: 18,
-                    color: Color(0xFF7A4B00),
-                  ),
-                  const Text(
-                    'Public read-only demo — sample data only; changes are disabled.',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: Color(0xFF5F3A00),
-                      fontSize: 13,
-                      fontWeight: FontWeight.w600,
+        Semantics(
+          container: true,
+          label:
+              'Public read-only demo. Sample data only. Changes are disabled.',
+          child: Material(
+            color: const Color(0xFFFFF3D6),
+            child: SafeArea(
+              bottom: false,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.base,
+                  vertical: AppSpacing.xs,
+                ),
+                child: Wrap(
+                  alignment: WrapAlignment.center,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: AppSpacing.sm,
+                  children: [
+                    const Icon(
+                      Icons.visibility_outlined,
+                      size: 18,
+                      color: Color(0xFF7A4B00),
                     ),
-                  ),
-                  TextButton(
-                    onPressed: _openSource,
-                    style: TextButton.styleFrom(
-                      foregroundColor: const Color(0xFF7A4B00),
-                      visualDensity: VisualDensity.compact,
+                    const Text(
+                      'Public read-only demo — sample data only; changes are disabled.',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Color(0xFF5F3A00),
+                        fontSize: 13,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
-                    child: const Text('View source'),
-                  ),
-                ],
+                    TextButton(
+                      onPressed: _openSource,
+                      style: TextButton.styleFrom(
+                        foregroundColor: const Color(0xFF7A4B00),
+                        visualDensity: VisualDensity.compact,
+                      ),
+                      child: const Text('View source'),
+                    ),
+                  ],
+                ),
               ),
             ),
           ),

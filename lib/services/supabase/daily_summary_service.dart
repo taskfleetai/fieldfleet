@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:intl/intl.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:http/http.dart' as http;
+import '../../config/demo_config.dart';
 import '../../config/supabase_config.dart';
 import '../../models/daily_ai_summary.dart';
 import '../../utils/app_logger.dart';
@@ -61,6 +62,10 @@ class SupabaseDailySummaryService {
     String? date,
     bool force = false,
   }) async {
+    // Summary generation calls a mutating Edge Function. The public demo may
+    // read an existing summary but must never trigger provider usage or writes.
+    if (DemoConfig.isReadOnly) return false;
+
     try {
       final session = _supabase.auth.currentSession;
       if (session == null) {
@@ -71,7 +76,8 @@ class SupabaseDailySummaryService {
         throw Exception('User must be authenticated to generate summary');
       }
 
-      final edgeFunctionUrl = '${SupabaseConfig.url}/functions/v1/daily-ai-summary';
+      final edgeFunctionUrl =
+          '${SupabaseConfig.url}/functions/v1/daily-ai-summary';
 
       final response = await http.post(
         Uri.parse(edgeFunctionUrl),
