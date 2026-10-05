@@ -269,6 +269,8 @@ development workflow, coding conventions, and the contribution terms.
 FieldFleet is distributed under the **Elastic License 2.0 (ELv2)** — the same source-available
 model popularized by Elastic, Redis, and MongoDB. See [LICENSE](LICENSE).
 
+Copyright © 2026 Taskfleet AI Inc. FieldFleet is a product of [Taskfleet AI Inc.](https://taskfleet.app)
+
 In plain terms, you **can**:
 
 - Use FieldFleet in production for your own business, free of charge.
